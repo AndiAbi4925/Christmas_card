@@ -48,7 +48,7 @@ function paintNight(canvas) {
     if(d<=radius && Math.hypot(x-radius*.43,y+radius*.35)>radius*.87)
       box(mx+x,my+y,1,1,d>radius-1?'#ffdb89':'#fff2bd');
   }
-  const scale = Math.min(1, w/310, h/215);
+  const scale = Math.min(1, w/246, h/215);
   const scene = {w,h,box,glow,random,ctx,scale};
   mountains(scene);
   forest(scene);
