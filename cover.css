@@ -63,7 +63,6 @@ h1 em { padding-right: .04em; }
 @keyframes twinkle { 50% { opacity:.48; } }
 .opening h1,.opening .date,.opening .prompt,.opening .spark { opacity:0; transition:opacity .25s; }
 .opening .spark { animation:none; }
-.opening .parcel { transition:opacity .3s .78s; opacity:0; }
 @media (max-height: 520px) {
   #cover { padding: 4svh 0 8svh; }
   #open { margin-top: 4svh; gap: 3svh; }
