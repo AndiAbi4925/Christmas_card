@@ -14,7 +14,7 @@
   filter: drop-shadow(0 12px 0 #080f2938) drop-shadow(0 0 28px #ffcd7724);
   animation: float 4s ease-in-out infinite;
 }
-.parcel img {
+.parcel > img {
   position: absolute;
   width: 100%;
   inset: 0;
@@ -37,24 +37,25 @@
   0%,100% { translate: 0 -3px; }
   50% { translate: 0 5px; }
 }
-@keyframes lift {
-  0% { transform: perspective(640px) rotateX(0); }
-  100% { transform: perspective(640px) rotateX(178deg); }
+
+.parcel .back { z-index:0; }
+.parcel .pocket {
+  z-index:3;
+  clip-path: polygon(0 7%, 50% 56%, 100% 7%, 100% 100%, 0 100%);
 }
-.opening .parcel { animation-play-state: paused; }
-.opening .seal { opacity: 0; scale: 1.3; transition: opacity .18s, scale .2s; }
-.opening .flap { animation: lift .55s .14s ease-in-out forwards; }
-.opening .parcel::after {
-  content: "";
-  position: absolute;
-  inset: 5% 7% 50%;
-  background: #fff3d9;
-  border: 4px solid #e8b689;
-  box-shadow: inset 0 0 0 4px #fff3d9, inset 0 0 0 5px #d49670;
-  transform-origin: bottom;
-  animation: emerge .36s .56s both;
+.parcel .flap { z-index:4; }
+.parcel .seal { z-index:5; }
+#open .parcel .sheet {
+  position:absolute;
+  z-index:2;
+  top:50%;
+  left:50%;
+  pointer-events:none;
+  text-align:center;
+  box-shadow:0 4px #b77d5d, 0 16px 46px #020b22a1;
 }
-@keyframes emerge {
-  from { transform: scaleY(0); }
-  to { transform: translateY(-70%) scaleY(1.7); }
+.opening .parcel {
+  animation-play-state:paused;
+  filter:none;
+  transition:filter .58s ease;
 }
