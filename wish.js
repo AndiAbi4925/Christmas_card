@@ -21,6 +21,7 @@ function updateLights() {
 }
 wish.addEventListener('click',()=>{
   started=performance.now();
+  document.dispatchEvent(new Event("lighttree"));
   wish.hidden=true;
   closing.hidden=false;
   tree.setAttribute('aria-label','Christmas tree with a glowing gold star, colorful lights and four presents.');
