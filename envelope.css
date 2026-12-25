@@ -1,0 +1,60 @@
+#open {
+  display: grid;
+  justify-items: center;
+  gap: clamp(20px, 4.6svh, 46px);
+  margin: clamp(32px, 6svh, 66px) auto 0;
+  padding: 0 0 12px;
+  -webkit-tap-highlight-color: transparent;
+}
+.parcel {
+  position: relative;
+  display: block;
+  width: min(56vw, 34svh, 302px);
+  aspect-ratio: 80/52;
+  filter: drop-shadow(0 12px 0 #080f2938) drop-shadow(0 0 28px #ffcd7724);
+  animation: float 4s ease-in-out infinite;
+}
+.parcel img {
+  position: absolute;
+  width: 100%;
+  inset: 0;
+  image-rendering: pixelated;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.parcel .seal {
+  width: 25%;
+  inset: 35% auto auto 37.5%;
+  filter: drop-shadow(0 4px 0 #8e40394d);
+  transition: scale .28s;
+}
+.parcel .flap { transform-origin: 50% 4%; }
+@media (hover:hover) {
+  #open:hover .seal { scale: 1.11; }
+}
+#open:active .seal { scale: .95; }
+@keyframes float {
+  0%,100% { translate: 0 -3px; }
+  50% { translate: 0 5px; }
+}
+@keyframes lift {
+  0% { transform: perspective(640px) rotateX(0); }
+  100% { transform: perspective(640px) rotateX(178deg); }
+}
+.opening .parcel { animation-play-state: paused; }
+.opening .seal { opacity: 0; scale: 1.3; transition: opacity .18s, scale .2s; }
+.opening .flap { animation: lift .55s .14s ease-in-out forwards; }
+.opening .parcel::after {
+  content: "";
+  position: absolute;
+  inset: 5% 7% 50%;
+  background: #fff3d9;
+  border: 4px solid #e8b689;
+  box-shadow: inset 0 0 0 4px #fff3d9, inset 0 0 0 5px #d49670;
+  transform-origin: bottom;
+  animation: emerge .36s .56s both;
+}
+@keyframes emerge {
+  from { transform: scaleY(0); }
+  to { transform: translateY(-70%) scaleY(1.7); }
+}
