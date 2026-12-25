@@ -5,7 +5,7 @@
   min-height: 100svh;
   padding: clamp(28px,4svh,56px) 16px;
 }
-#letter {
+:is(#letter, .sheet) {
   width: min(100%, 570px);
   position: relative;
   color: #402837;
@@ -15,27 +15,27 @@
   padding: 32px clamp(24px,6vw,58px) 24px;
   outline: none;
 }
-#letter::before {
+:is(#letter, .sheet)::before {
   content: ""; position: absolute; inset: 8px;
   border: 1px solid #cda777;
   outline: 1px solid #cda77777;
   outline-offset: 3px;
   pointer-events: none;
 }
-#letter h2 {
+:is(#letter, .sheet) h2 {
   color: #993c40;
   font-size: clamp(31px, 8.95vw, 50px);
   letter-spacing: -.02em;
   line-height: 1.14;
 }
-#letter p {
+:is(#letter, .sheet) p {
   font: 18px/1.48 Georgia, "Times New Roman", serif;
   text-wrap: pretty;
   margin: 14px auto;
   max-width: 39ch;
 }
-#letter p em { white-space: nowrap; color: #9b333b; }
-#letter img { display: block; margin: 18px auto 0; image-rendering: pixelated; }
+:is(#letter, .sheet) p em { white-space: nowrap; color: #9b333b; }
+:is(#letter, .sheet) img { display: block; margin: 18px auto 0; image-rendering: pixelated; }
 #again {
   font: 13px var(--mono);
   padding: 14px 18px;
@@ -45,9 +45,9 @@
 #again:hover { text-decoration: underline; }
 @media (max-width: 720px) {
   #inside { padding-top: 72px; }
-  #letter p { font-size: 17px; }
+  :is(#letter, .sheet) p { font-size: 17px; }
 }
 @media (max-width: 360px) {
   #inside { padding-inline: 10px; }
-  #letter { padding-inline: 18px; }
+  :is(#letter, .sheet) { padding-inline: 18px; }
 }
