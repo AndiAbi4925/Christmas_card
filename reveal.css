@@ -1,12 +1,17 @@
-@keyframes unfold {
-  from { opacity: 0; transform: translateY(24px) scale(.96); }
-}
 @keyframes appear {
   from { opacity: 0; transform: translateY(6px); }
 }
+.unwrapping { overflow: hidden; }
+.unwrapping #inside { visibility:hidden; }
+.unwrapping #cover {
+  position: fixed;
+  inset: 0;
+  height: 100svh;
+  z-index: 1;
+  pointer-events: none;
+}
 @media (prefers-reduced-motion: no-preference) {
-  body:not(.paused) #inside { animation: unfold .48s ease-out both; }
-  body:not(.paused) #letter p { animation: appear .46s .18s ease-out both; }
-  body:not(.paused) #letter p:nth-of-type(2) { animation-delay: .32s; }
-  body:not(.paused) #letter p:nth-of-type(3) { animation-delay: .46s; }
+  .arrived #tree, .arrived #wish, .arrived #again {
+    animation: appear .46s ease-out both;
+  }
 }
