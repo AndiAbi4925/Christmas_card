@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#0a132e">
+  <title>A little Christmas for Melisa</title>
+  <link rel="icon" href="heart.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="type.css">
+  <link rel="stylesheet" href="night.css">
+  <link rel="stylesheet" href="cover.css">
+  <link rel="stylesheet" href="envelope.css">
+  <link rel="stylesheet" href="letter.css">
+  <link rel="stylesheet" href="reveal.css">
+</head>
+<body>
+  <canvas id="night" aria-hidden="true"></canvas>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div id="shade"></div>
+  <button id="motion" aria-label="Pause animations">
+    <svg viewBox="0 0 16 16" aria-hidden="true">
+      <path id="pause-icon" d="M3 2h3v12H3zM10 2h3v12h-3z"/>
+      <path id="play-icon" d="M4 1v14l10-7z"/>
+    </svg>
+  </button>
+  <main>
+    <section id="cover" aria-label="Christmas delivery">
+      <time datetime="2026-12-25" class="date">25 Dec 2026</time>
+      <h1>For <em>Melisa</em></h1>
+      <button id="open" aria-controls="inside" aria-label="Open your Christmas letter">
+        <span class="parcel">
+          <img src="envelope.svg" alt="">
+          <img src="flap.svg" class="flap" alt="">
+          <img src="heart.svg" class="seal" alt="">
+          <span class="spark s1"></span><span class="spark s2"></span>
+          <span class="spark s3"></span><span class="spark s4"></span>
+        </span>
+        <span class="prompt">Tap to open</span>
+      </button>
+    </section>
+    <section id="inside" hidden aria-label="Christmas card">
+      <article id="letter" tabindex="-1">
+        <h2>Merry Christmas, <em>adek.</em></h2>
+        <p>Hope this holiday brings you so much peace, warmth, and happiness.</p>
+        <p>Thank you for being in my life and making this year so meaningful.</p>
+        <p>Wishing you the coziest Christmas, <em>I love you.</em></p>
+        <img src="heart.svg" width="22" alt="">
+      </article>
+      <button id="again">↶ Open again</button>
+    </section>
+  </main>
+  <script src="sky.js"></script>
+  <script src="mountains.js"></script>
+  <script src="forest.js"></script>
+  <script src="cabin.js"></script>
+  <script src="foreground.js"></script>
+  <script src="snow.js"></script>
+  <script src="card.js"></script>
+</body>
+</html>
