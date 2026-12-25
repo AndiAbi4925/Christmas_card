@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="52" viewBox="0 0 80 52" shape-rendering="crispEdges">
+  <defs>
+    <pattern id="trim" width="10" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#d36a5b" d="M0 3h1V2h1V1h1V0h4v1H6v1H5v1H4v1H0z"/>
+    </pattern>
+  </defs>
+  <path fill="#321e30" d="M0 2h2V0h76v2h2v48h-2v2H2v-2H0z"/>
+  <path fill="#ba7254" d="M1 3h1V1h76v2h1v46h-1v2H2v-2H1z"/>
+  <path fill="#fbe1b0" d="M2 2h76v46H2z"/>
+  <path fill="#d59872" d="M3 3h74v42H3z"/>
+  <path fill="#9b534d" d="M4 4h72v40H4z"/>
+  <path fill="#ffedc7" d="M2 5l35 23L2 47zM78 5L43 28l35 19z"/>
+  <path fill="#efc48e" d="M2 5l35 23-3 1L2 8zM78 5L43 28l3 1L78 8z"/>
+  <path fill="#db9b73" d="M2 45L36 23h8l34 22v3H2z"/>
+  <path fill="#ffedc9" d="M2 47L36 25h8l34 22v2H2z"/>
+  <path fill="#fff8de" d="M2 47L36 25h8l34 22H75L43 26h-6L5 47z"/>
+  <path fill="#eec698" d="M2 48h76v2H2z"/>
+  <path fill="url(#trim)" d="M2 44h76v4H2z"/>
+  <path fill="#fff2d4" d="M2 44h3v4H2zM75 44h3v4h-3z"/>
+  <path fill="#ebbc87" d="M2 8h1v34H2zM77 8h1v34h-1z"/>
+</svg>
