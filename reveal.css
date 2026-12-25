@@ -1,0 +1,12 @@
+@keyframes unfold {
+  from { opacity: 0; transform: translateY(24px) scale(.96); }
+}
+@keyframes appear {
+  from { opacity: 0; transform: translateY(6px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body:not(.paused) #inside { animation: unfold .48s ease-out both; }
+  body:not(.paused) #letter p { animation: appear .46s .18s ease-out both; }
+  body:not(.paused) #letter p:nth-of-type(2) { animation-delay: .32s; }
+  body:not(.paused) #letter p:nth-of-type(3) { animation-delay: .46s; }
+}
