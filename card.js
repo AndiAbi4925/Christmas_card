@@ -7,6 +7,7 @@ const again = document.querySelector('#again');
 openCard.addEventListener('click', () => {
   if (cover.classList.contains('opening')) return;
   cover.classList.add('opening');
+  document.dispatchEvent(new Event('unseal'));
   setTimeout(() => {
     document.body.classList.add('reading');
     cover.hidden = true;
