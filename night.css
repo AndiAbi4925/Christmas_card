@@ -17,7 +17,7 @@ button:focus-visible { outline: 2px dashed var(--gold); outline-offset: 8px; }
 #snow { z-index: -2; }
 #shade { z-index: -1; background: #070f27; opacity: 0; transition: opacity .65s; }
 .reading #shade { opacity: .46; }
-#motion {
+#motion, #sound {
   position: fixed;
   top: max(21px, env(safe-area-inset-top)); right: max(21px, env(safe-area-inset-right));
   width: 44px; height: 44px;
@@ -27,15 +27,22 @@ button:focus-visible { outline: 2px dashed var(--gold); outline-offset: 8px; }
   display: grid; place-items: center;
   z-index: 2;
 }
-#motion svg { width: 16px; fill: var(--cream); }
-#motion:hover { background: #26375c; }
+#motion svg, #sound svg { width: 16px; fill: var(--cream); }
+#motion:hover, #sound:hover { background: #26375c; }
 .paused #pause-icon, body:not(.paused) #play-icon { display: none; }
 .paused .parcel, .paused .spark, .paused .prompt::before, .paused .prompt::after, .paused #afterglow img {
   animation-play-state: paused;
 }
 @media (max-width: 540px) {
-  #motion { right: 14px; top: 14px; }
+  #motion, #sound { right: 14px; top: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
+}
+#sound { margin-right: 54px; }
+#sound svg { width: 21px; }
+#sound[aria-pressed="true"] .cross,
+#sound[aria-pressed="false"] .waves { display: none; }
+@media (min-width: 721px) and (max-width: 850px) {
+  .reading #inside { padding-top: 78px; }
 }
