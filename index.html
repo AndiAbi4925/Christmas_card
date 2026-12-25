@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="envelope.css">
   <link rel="stylesheet" href="letter.css">
   <link rel="stylesheet" href="reveal.css">
+  <link rel="stylesheet" href="wish.css">
 </head>
 <body>
   <canvas id="night" aria-hidden="true"></canvas>
@@ -47,6 +48,13 @@
         <p>Wishing you the coziest Christmas, <em>I love you.</em></p>
         <img src="heart.svg" width="22" alt="">
       </article>
+      <canvas id="tree" width="960" height="646" role="img"
+              aria-label="An ASCII Christmas tree waiting to be lit."></canvas>
+      <button id="wish">Light up the tree <img src="heart.svg" width="17" alt=""></button>
+      <p id="afterglow" hidden tabindex="-1">
+        Of all the lights this Christmas,<br><em>you’re still my favorite one.</em>
+        <img src="heart.svg" width="24" alt="">
+      </p>
       <button id="again">↶ Open again</button>
     </section>
   </main>
@@ -57,5 +65,9 @@
   <script src="foreground.js"></script>
   <script src="snow.js"></script>
   <script src="card.js"></script>
+  <script src="artwork.js"></script>
+  <script src="ornaments.js"></script>
+  <script src="tree.js"></script>
+  <script src="wish.js"></script>
 </body>
 </html>
