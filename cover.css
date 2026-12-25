@@ -1,0 +1,71 @@
+#cover {
+  display: grid;
+  min-height: 100svh;
+  align-content: center;
+  padding: 2svh 0 12svh;
+  overflow: hidden;
+}
+.date, .prompt {
+  font: 500 clamp(12px, 1.66svh, 16px)/1.5 var(--mono);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.date {
+  color: var(--gold);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  margin: 0;
+  text-shadow: 0 0 12px #ffc34d55;
+}
+.date::before, .date::after {
+  content: ""; width: 46px; height: 7px;
+  background: radial-gradient(closest-side, var(--gold) 85%, transparent) right center / 6px 6px no-repeat,
+    linear-gradient(90deg, transparent, #ffda94a1) left center / 95% 1px no-repeat;
+}
+.date::after { transform: rotate(180deg); }
+h1, h2 { margin: 0; font-family: var(--display); font-weight: normal; }
+h1 {
+  font-size: min(22vw, 12.8svh, 125px);
+  line-height: 1.05;
+  letter-spacing: -.028em;
+  margin-top: clamp(12px, 2svh, 24px);
+  text-shadow: 0 3px 0 #091231, 0 0 36px #ffda9e29;
+}
+h1 em { padding-right: .04em; }
+.prompt {
+  letter-spacing: .035em;
+  font-size: clamp(15px, 2.1svh, 19px);
+  text-shadow: 1px 2px #152142;
+}
+.prompt::before,.prompt::after {
+  content: "";
+  width: 6px; height: 6px; background: var(--gold);
+  transform: rotate(45deg);
+  animation: twinkle 2.4s ease-in-out infinite;
+}
+.spark {
+  background: #ffdf95;
+  position: absolute;
+  --u: clamp(2px,.37svh,4px);
+  width: var(--u); height: var(--u);
+  box-shadow: 0 0 13px 3px #ffd67266,
+    0 calc(-2 * var(--u)) #ffdf95, 0 calc(2 * var(--u)) #ffdf95,
+    0 var(--u) #ffdf95, 0 calc(-1 * var(--u)) #ffdf95,
+    var(--u) 0 #ffdf95, calc(-1 * var(--u)) 0 #ffdf95;
+  animation: twinkle 2.6s ease-in-out infinite;
+}
+.s1 { left:-14%; top:20%; scale:1.55; }
+.s2 { right:-17%; top:67%; scale:1.25; animation-delay:-1s; }
+.s3 { right:-7%; top:-9%; animation-delay:-.5s; }
+.s4 { left:-8%; bottom:5%; scale:.85; animation-delay:-1.7s; }
+@keyframes twinkle { 50% { opacity:.48; } }
+.opening h1,.opening .date,.opening .prompt,.opening .spark { opacity:0; transition:opacity .25s; }
+.opening .spark { animation:none; }
+.opening .parcel { transition:opacity .3s .78s; opacity:0; }
+@media (max-height: 520px) {
+  #cover { padding: 4svh 0 8svh; }
+  #open { margin-top: 4svh; gap: 3svh; }
+  h1 { margin-top: 1svh; }
+}
